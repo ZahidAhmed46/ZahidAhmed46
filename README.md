@@ -22,7 +22,6 @@
 <br/><br/>
 
 <a href="https://github.com/ZahidAhmed46"><img src="https://img.shields.io/badge/GitHub-ZahidAhmed46-1a1a1a?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://tryhackme.com"><img src="https://img.shields.io/badge/TryHackMe-Active-B91C1C?style=for-the-badge&logo=tryhackme&logoColor=white" /></a>
 <a href="https://kaggle.com"><img src="https://img.shields.io/badge/Kaggle-Active-1a1a1a?style=for-the-badge&logo=kaggle&logoColor=20BEFF" /></a>
 
 </div>
@@ -41,8 +40,6 @@ class Zahid:
     currently   = "Turning raw datasets into clean, actionable insights"
     hackathons  = ["Chakravyuha 3.0 @ BITM Bellary — Pollution Intelligence Grid"]
     open_source = ["Contributor: Pollution Intelligence Grid (Not-muzzyy)"]
-    certs       = ["Google Cloud Cybersecurity", "HuggingFace AI Agents",
-                   "Anthropic AI Fluency", "Claude 101", "Claude Code In Action"]
     goal        = "Data Analyst / Business Intelligence Engineer  +  MCA / MSc"
     fun_fact    = "Contributed to an AI pollution forecasting system in 24 hours."
 ```
@@ -140,15 +137,8 @@ Exploratory data analysis, dashboard building, and business intelligence project
 
 ---
 
-## <img src="https://skillicons.dev/icons?i=gcp" width="22" valign="middle" /> &nbsp;Certifications
 
-| &nbsp; | Certification | Issued By | Year |
-|:---:|---|---|:---:|
-| <img src="https://img.shields.io/badge/G-B91C1C?style=flat-square&logo=google&logoColor=white" /> | Google Cloud Cybersecurity Course | Google | 2025 |
-| <img src="https://img.shields.io/badge/HF-B91C1C?style=flat-square&logo=huggingface&logoColor=white" /> | AI Agents Fundamentals | Hugging Face | 2026 |
-| <img src="https://img.shields.io/badge/A-B91C1C?style=flat-square&logoColor=white" /> | AI Fluency: Framework & Foundations | Anthropic | 2026 |
-| <img src="https://img.shields.io/badge/A-B91C1C?style=flat-square&logoColor=white" /> | Claude 101 | Anthropic | 2026 |
-| <img src="https://img.shields.io/badge/A-B91C1C?style=flat-square&logoColor=white" /> | Claude Code In Action | Anthropic | 2026 |
+
 
 ---
 
@@ -176,7 +166,6 @@ Exploratory data analysis, dashboard building, and business intelligence project
 
 ---
 
-## <img src="https://skillicons.dev/icons?i=linux" width="22" valign="middle" /> &nbsp;Currently
 
 ```
 [*] Building data analysis and visualization projects for my portfolio
